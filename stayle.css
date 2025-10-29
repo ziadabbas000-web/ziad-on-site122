@@ -1,0 +1,319 @@
+*{
+    margin:0;
+    padding:0;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+ 
+
+
+/* START Header Section */
+.Navbar{
+    display:flex; 
+    margin-left: 2%;   
+}
+.Navbar .z1 img{
+    width:95px;
+    margin-left:2%;
+    margin-top:15px;
+}
+.Navbar .z2 p {
+    margin-left:10px;
+    margin-top:30px;
+    font-size:30px;
+    color:#354056;
+}
+/* END Header Section */
+
+
+/* START Banner Section */
+.header {
+   background-image:url(imge/headerbg.png);
+   background-repeat:no-repeat;
+   background-size:cover;
+   background-position:center;
+   height:800px;
+   margin-top:15px;
+   text-align: center;
+}
+.header .D1 h1 {
+    text-align:center;
+    color:#fff;
+    font-size:110px;
+    padding-top:200px;
+}
+.header .D1 hr {
+    text-align:center;
+    width:650px;
+    height:2px;
+    margin-left:520px;
+    background-color:#42a8ff;
+    border:none;
+}
+.header .D1 p {
+    text-align:center;
+    margin-top:35px;
+    font-size:25px;
+    color:#fff;
+    
+    
+}
+.header .a1 a{
+
+    border:solid 2px #42a8ff ;
+
+    padding: 14px 26px;
+    color:#ffffff;
+    font-size:15px;
+    text-decoration: none;  
+}
+/* END Banner Section */
+
+
+
+/* START Desing Section */
+.Banner-Section{
+    background-color:#f6f9f9;
+    padding-bottom:90px;
+    text-align: center;
+}
+.Banner-Section .E1 h1{
+   color:#353f55;
+    text-align:center;
+    margin-left:330px;
+    padding-top:60px;
+    width:950px;
+}
+.Banner-Section .E2 p{
+   color:#9e9e9e;
+    text-align:center;
+    margin-left:330px;
+    margin-top:27px;
+    width:930px;
+}
+/* END Desing Section */
+
+
+
+/* START Feares Section */
+.Desing-Section{
+    display: flex;
+    margin-left:150px;
+    margin-top: 66px;
+    padding-bottom:66px;
+}
+.Desing-Section .lan {
+    width:300px;
+    margin-left:90px;
+}
+.Desing-Section .lan img{
+    border-radius:5px;
+    width:80px;
+    margin-left:110px;
+}
+
+.Desing-Section .lan h3{
+    text-align: center;
+    margin-top:18px;
+    color:#2b354b;
+} 
+.Desing-Section .lan p{
+    text-align: center;
+    margin-top:10px;
+    color:#9c9c9c;
+} 
+/* END Feares Section */
+
+
+
+/* START Showcase Section  */
+.Feares-Section{
+    background-color:#f6f9f9;
+    padding-bottom:100px;
+}
+.Feares-Section .tex{
+    text-align:center;
+    padding-top:66px;
+    padding-bottom:66px;
+}
+.Feares-Section .tex h1{
+    color:#364056;
+    font-size:33px;
+}
+.Feares-Section .tex p{
+    color: #a5a5a5;
+    margin-top:14px;
+}
+.Feares-Section .phot {
+    display:grid;
+    grid-template-columns:auto auto auto;
+    justify-content:center;
+    align-content: center;
+    gap:20px;
+}
+.Feares-Section .phot .img-1{
+    width:360px;
+    height:260px;
+    background-image: url(imge/image1.jpg); 
+    background-size:cover;
+}
+.Feares-Section .phot .img-1:hover{  
+    border-radius:7px;
+    background:linear-gradient(#2cadf8cf ,#44a5a1c0  ,#3a2cf886 ), url(imge/image1.jpg); 
+    background-size:cover; 
+}
+.Feares-Section .phot .img-2{
+    width: 360px;
+    height:260px;
+    background-image: url(imge/image2.jpg); 
+    background-size:cover;
+}
+.Feares-Section .phot .img-2:hover{
+    border-radius:7px;
+    background:linear-gradient(#2cadf8cf ,#44a5a1c0  ,#3a2cf886 ), url(imge/image2.jpg); 
+    background-size:cover; 
+}
+.Feares-Section .phot .img-3{
+    width: 360px;
+    height:260px;
+    background-image: url(imge/image3.jpg); 
+    background-size:cover;
+}
+.Feares-Section .phot .img-3:hover{
+    border-radius:7px;
+    background:linear-gradient(#2cadf8cf ,#44a5a1c0  ,#3a2cf886 ), url(imge/image3.jpg); 
+    background-size:cover; 
+}
+.Feares-Section .phot .img-4{
+    width: 360px;
+    height:260px;
+    background-image: url(imge/image4.jpg); 
+    background-size:cover;
+}
+.Feares-Section .phot .img-4:hover{
+    border-radius:7px;
+    background:linear-gradient(#2cadf8cf ,#44a5a1c0  ,#3a2cf886 ), url(imge/image4.jpg); 
+    background-size:cover; 
+}
+.Feares-Section .phot .img-5{
+    width: 360px;
+    height:260px;
+    background-image: url(imge/image5.jpg); 
+    background-size:cover;
+}
+.Feares-Section .phot .img-5:hover{
+    border-radius:7px;
+    background:linear-gradient(#2cadf8cf ,#44a5a1c0  ,#3a2cf886 ), url(imge/image5.jpg); 
+    background-size:cover; 
+}
+.Feares-Section .phot .img-6{
+    width: 360px;
+    height:260px;
+    background-image: url(imge/image6.jpg); 
+    background-size:cover;
+}
+.Feares-Section .phot .img-6:hover{
+    border-radius:7px;
+    background:linear-gradient(#2cadf8cf ,#44a5a1c0  ,#3a2cf886 ), url(imge/image6.jpg); 
+    background-size:cover; 
+}
+/* END  Showcase Section  */
+
+
+
+/* START Contact Section  */
+.Showcase-Section{
+    background:linear-gradient(#152e68db ,#152241db  ,#030405db ), url(imge/contactbg.png);
+    background-repeat:no-repeat;
+    text-align:center;
+    background-size: cover;
+    height:650px;
+}
+.Showcase-Section .text h1{
+    color:#fff;
+    font-size:40px;
+    padding-top:60px;
+}
+.Showcase-Section .text p{
+    color:#fff;
+    padding-top:15px;
+}
+.Showcase-Section form{
+    color:#fff;
+    padding-top:30px;
+}
+.Showcase-Section form #inp1{
+    color:#fff;
+    padding:15px 167px;
+    outline: none;
+    background: transparent;
+    border:solid 2px #979797;
+}
+.Showcase-Section form #inp2{
+    margin-top:10px;
+    color:#fff;
+    padding:15px 167px;
+    outline: none;
+    background: transparent;
+    border:solid 2px #979797;
+}
+.Showcase-Section form #inp3{
+    margin-top:10px;
+    color:#fff;
+    outline: none;
+    background: transparent;
+    border:solid 2px #979797;
+    padding:8px 80px;
+}
+.Showcase-Section form #inp4{
+    padding-right:100px;
+    margin:10px;
+}
+.Showcase-Section form #inp5{
+    padding:10px 35px;
+    background:transparent;
+    border:solid 2px #42a8ff;
+    outline:none;
+    color:#ffffff;
+    margin-top:17px ;
+    margin-left: 206px;
+    border-radius:3px; 
+}
+/* END Contact Section */
+
+
+
+/* START Footer Section */
+.footer{
+    display:flex;
+}
+.footer #Copy{
+    margin-top:40px;
+    padding-bottom:35px;
+    padding-left:200px;
+    color: #979797;
+    display:inline-block;
+}
+.footer .icons{
+    margin-left:700px;
+}
+.footer .icons img{
+    margin-top:30px;
+    width:40px;
+    display:flex;
+    display: inline-block;
+}
+.footer .icons #ic-1{
+    width:37px;
+}
+.footer .icons #ic-2{ 
+    margin-left:10px;
+}
+.footer .icons #ic-3{ 
+    margin-left:10px;
+}
+.footer .icons #ic-4{ 
+    margin-left:10px;
+}
+/* END  Footer Section */
+   
+
